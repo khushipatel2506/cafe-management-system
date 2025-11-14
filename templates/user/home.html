@@ -1,0 +1,589 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from p.w3layouts.com/demosWTR/Freedom/30-11-2019/fruitant-freedom-web-demo_Free/725621093/web/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 18 Jan 2024 08:47:16 GMT -->
+<!-- Added by HTTrack -->
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>The Garden Cafe & Restro</title>
+    <link rel="stylesheet" href="{% static 'user/assets/css/style-freedom.css' %}">
+</head>
+
+<body>
+    <script src="{% static 'user/assets/ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js' %}"></script>
+    <script src="{% static 'user/assets/m.servedby-buysellads.com/monetization.js' %}" type="text/javascript"></script>
+    <script>
+        (function () {
+            if (typeof _bsa !== 'undefined' && _bsa) {
+                // format, zoneKey, segment:value, options
+                _bsa.init('flexbar', 'CKYI627U', 'placement:w3layoutscom');
+            }
+        })();
+    </script>
+    <script>
+        (function () {
+            if (typeof _bsa !== 'undefined' && _bsa) {
+                // format, zoneKey, segment:value, options
+                _bsa.init('fancybar', 'CKYDL2JN', 'placement:demo');
+            }
+        })();
+    </script>
+    <script>
+        (function () {
+            if (typeof _bsa !== 'undefined' && _bsa) {
+                // format, zoneKey, segment:value, options
+                _bsa.init('stickybox', 'CKYI653J', 'placement:w3layoutscom');
+            }
+        })();
+    </script>
+    <!--<script>(function(v,d,o,ai){ai=d.createElement("script");ai.defer=true;ai.async=true;ai.src=v.location.protocol+o;d.head.appendChild(ai);})(window, document, "//a.vdo.ai/core/w3layouts_V2/vdo.ai.js?vdo=34");</script>-->
+    <div id="codefund"><!-- fallback content --></div>
+    <script src="{% static 'user/assets/codefund.io/properties/441/funder.js' %}" async="async"></script>
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src='https://www.googletagmanager.com/gtag/js?id=G-98H8KRKT85'></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-98H8KRKT85');
+    </script>
+    <meta name="robots" content="noindex">
+
+    <body>
+        <!-- Demo bar start -->
+        <link rel="stylesheet" href="{% static 'user/assets/css/font-awesome.min.css' %}">
+        <!-- New toolbar-->
+        <style>
+            * {
+                box-sizing: border-box;
+                font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+            }
+
+
+            #w3lDemoBar.w3l-demo-bar {
+                top: 0;
+                right: 0;
+                bottom: 0;
+                z-index: 9999;
+                padding: 40px 5px;
+                padding-top: 70px;
+                margin-bottom: 70px;
+                background: #0D1326;
+                border-top-left-radius: 9px;
+                border-bottom-left-radius: 9px;
+            }
+
+            #w3lDemoBar.w3l-demo-bar a {
+                display: block;
+                color: #e6ebff;
+                text-decoration: none;
+                line-height: 24px;
+                opacity: .6;
+                margin-bottom: 20px;
+                text-align: center;
+            }
+
+            #w3lDemoBar.w3l-demo-bar span.w3l-icon {
+                display: block;
+            }
+
+            #w3lDemoBar.w3l-demo-bar a:hover {
+                opacity: 1;
+            }
+
+            #w3lDemoBar.w3l-demo-bar .w3l-icon svg {
+                color: #e6ebff;
+            }
+
+            #w3lDemoBar.w3l-demo-bar .responsive-icons {
+                margin-top: 30px;
+                border-top: 1px solid #41414d;
+                padding-top: 40px;
+            }
+
+            #w3lDemoBar.w3l-demo-bar .demo-btns {
+                border-top: 1px solid #41414d;
+                padding-top: 30px;
+            }
+
+            #w3lDemoBar.w3l-demo-bar .responsive-icons a span.fa {
+                font-size: 26px;
+            }
+
+            #w3lDemoBar.w3l-demo-bar .no-margin-bottom {
+                margin-bottom: 0;
+            }
+
+            .toggle-right-sidebar span {
+                background: #0D1326;
+                width: 50px;
+                height: 50px;
+                line-height: 50px;
+                text-align: center;
+                color: #e6ebff;
+                border-radius: 50px;
+                font-size: 26px;
+                cursor: pointer;
+                opacity: .5;
+            }
+
+            .pull-right {
+                float: right;
+                position: fixed;
+                right: 0px;
+                top: 70px;
+                width: 90px;
+                z-index: 99999;
+                text-align: center;
+            }
+
+            /* ============================================================
+RIGHT SIDEBAR SECTION
+============================================================ */
+
+            #right-sidebar {
+                width: 90px;
+                position: fixed;
+                height: 100%;
+                z-index: 1000;
+                right: 0px;
+                top: 0;
+                margin-top: 60px;
+                -webkit-transition: all .5s ease-in-out;
+                -moz-transition: all .5s ease-in-out;
+                -o-transition: all .5s ease-in-out;
+                transition: all .5s ease-in-out;
+                overflow-y: auto;
+            }
+
+            /* ============================================================
+RIGHT SIDEBAR TOGGLE SECTION
+============================================================ */
+
+            .hide-right-bar-notifications {
+                margin-right: -300px !important;
+                -webkit-transition: all .3s ease-in-out;
+                -moz-transition: all .3s ease-in-out;
+                -o-transition: all .3s ease-in-out;
+                transition: all .3s ease-in-out;
+            }
+
+
+
+            @media (max-width: 992px) {
+                #w3lDemoBar.w3l-demo-bar a.desktop-mode {
+                    display: none;
+
+                }
+            }
+
+            @media (max-width: 767px) {
+                #w3lDemoBar.w3l-demo-bar a.tablet-mode {
+                    display: none;
+
+                }
+            }
+
+            @media (max-width: 568px) {
+                #w3lDemoBar.w3l-demo-bar a.mobile-mode {
+                    display: none;
+                }
+
+                #w3lDemoBar.w3l-demo-bar .responsive-icons {
+                    margin-top: 0px;
+                    border-top: none;
+                    padding-top: 0px;
+                }
+
+                #right-sidebar,
+                .pull-right {
+                    width: 90px;
+                }
+
+                #w3lDemoBar.w3l-demo-bar .no-margin-bottom-mobile {
+                    margin-bottom: 0;
+                }
+            }
+        </style>
+        <!--<div class="pull-right toggle-right-sidebar">
+            <span class="fa title-open-right-sidebar tooltipstered fa-angle-double-right"></span>
+        </div>-->
+
+        <div id="right-sidebar" class="right-sidebar-notifcations nav-collapse">
+            <div class="bs-example bs-example-tabs right-sidebar-tab-notification" data-example-id="togglable-tabs">
+
+                <!-- <div id="w3lDemoBar" class="w3l-demo-bar">
+        <div class="demo-btns">
+        <a href="https://w3layouts.com/?p=">
+            <span class="w3l-icon -back">
+                <span class="fa fa-arrow-left"></span>
+            </span>
+            <span class="w3l-text">Back</span>
+        </a>
+        <a href="https://w3layouts.com/?p=">
+            <span class="w3l-icon -download">
+                <span class="fa fa-download"></span>
+            </span>
+            <span class="w3l-text">Download</span>
+        </a>
+        <a href="https://w3layouts.com/checkout/?add-to-cart=" class="no-margin-bottom-mobile">
+            <span class="w3l-icon -buy">
+                <span class="fa fa-shopping-cart"></span>
+            </span>
+            <span class="w3l-text">Buy</span>
+        </a>
+    </div>-->
+                <!---<div class="responsive-icons">
+            <a href="#url" class="desktop-mode">
+                <span class="w3l-icon -desktop">
+                    <span class="fa fa-desktop"></span>
+                </span>
+            </a>
+            <a href="#url" class="tablet-mode">
+                <span class="w3l-icon -tablet">
+                    <span class="fa fa-tablet"></span>
+                </span>
+            </a>
+            <a href="#url" class="mobile-mode no-margin-bottom">
+                <span class="w3l-icon -mobile">
+                    <span class="fa fa-mobile"></span>
+                </span>
+            </a>
+        </div>-->
+            </div>
+            <div class="right-sidebar-panel-content animated fadeInRight" tabindex="5003"
+                style="overflow: hidden; outline: none;">
+            </div>
+        </div>
+        </div>
+        </div>
+
+
+        <!-- Headers-4 block -->
+        <!--header-->
+        {% include 'user/header.html' %}
+        <!-- Headers end-->
+
+        <!-- Headers-4 block -->
+
+        <script src="{% static 'user/assets/js/jquery-3.3.1.min.js' %}"></script>
+        <script>
+            $('#drop').change(function () {
+                if ($('#drop').is(":checked")) {
+                    $('body').css('overflow', 'hidden');
+                } else {
+                    $('body').css('overflow', 'auto');
+                }
+            });
+        </script>
+        <!-- covers -->
+        <section class="w3l-covers-9-main">
+            <div class="covers-9">
+                <div class="csslider infinity" id="slider1">
+                    <input type="radio" name="slides" checked="checked" id="slides_1" />
+                    <input type="radio" name="slides" id="slides_2" />
+                    <input type="radio" name="slides" id="slides_3" />
+                    <input type="radio" name="slides" id="slides_4" />
+                    <ul class="banner_slide_bg">
+                        <li>
+                            <div class="wrapper">
+                                <div class="cover-top-center-9">
+                                    <div class="w3ls_cover_txt-9">
+
+                                        <h3 class="title-cover-9">The Garden Cafe & Restro </h3>
+                                        <p class="para-cover-9">Welcome to Garden Cafe & Restro
+
+                                            At Garden Cafe & Restro, we offer a unique dining experience where nature
+                                            meets flavor. Nestled in the heart of the city, our restaurant provides a
+                                            serene ambiance with lush greenery, soothing music, and a menu crafted to
+                                            delight your taste buds. 🌿✨</p>
+                                        <a href="/user/about" class="actionbg button-cover-9">Read More</a>
+                                        <a href="/user/shop" class="actionbg-border button-cover-9">Order Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="wrapper">
+                                <div class="cover-top-center-9">
+                                    <div class="w3ls_cover_txt-9">
+                                        <h3 class="title-cover-9">Naturally Delicious, Made with Love</h3>
+                                        <p class="para-cover-9">We believe that the best flavors
+                                            come from nature, crafted with care and served with heart. Our passion for
+                                            fresh, wholesome ingredients and thoughtful preparation shines through in
+                                            every dish we create.</p>
+                                        <a href="/user/about" class="actionbg button-cover-9">Read More</a>
+                                        <a href="/user/shop" class="actionbg-border button-cover-9">Order Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="wrapper">
+                                <div class="cover-top-center-9">
+                                    <div class="w3ls_cover_txt-9">
+                                        <h3 class="title-cover-9">So Many Dishes, So Much Delight</h3>
+                                        <p class="para-cover-9"> "Indulge in the joy of variety, as each dish offers its
+                                            own unique taste and story—perfect for those who love to explore and savor
+                                            different cultures through food!"</p>
+                                        <a href="/user/about" class="actionbg button-cover-9">Read More</a>
+                                        <a href="/user/shop" class="actionbg-border button-cover-9">Order Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="wrapper">
+                                <div class="cover-top-center-9">
+                                    <div class="w3ls_cover_txt-9">
+                                        <h3 class="title-cover-9">Veggie Vibes Cafe & Restro</h3>
+                                        <p class="para-cover-9"> From creative salads and hearty bowls to innovative
+                                            veggie burgers and craveable sides, we've got something to satisfy every
+                                            craving. Good food, good vibes, and good company – come experience the
+                                            Veggie Vibes!"</p>
+                                        <a href="/user/about" class="actionbg button-cover-9">Read More</a>
+                                        <a href="/user/shop" class="actionbg-border button-cover-9">Order Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                    <div class="arrows">
+                        <label for="slides_1"></label>
+                        <label for="slides_2"></label>
+                        <label for="slides_3"></label>
+                        <label for="slides_4"></label>
+                    </div>
+                    <div class="navigation">
+                        <div>
+                            <label for="slides_1"></label>
+                            <label for="slides_2"></label>
+                            <label for="slides_3"></label>
+                            <label for="slides_4"></label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- //covers -->
+        <!-- w3l-bottom-menu-7 -->
+        <section class="w3l-bottom-menu-7" id="about">
+            <div class="bottom-nav-menu">
+                <div class="wrapper">
+                    <div class="hny-nav">
+                        <div class="left-grid">
+                            <h3>Pure & Fresh</h3>
+                        </div>
+                        <div class="right">
+                            <p>A Taste of Freshness in Every Bite!<br />
+                                we believe that great food starts with the finest, freshest
+                                ingredients. Our menu is a celebration of vibrant flavors, crafted with care and passion
+                                to bring you wholesome, delicious dishes that nourish the body and delight the senses.
+                                Whether you're craving a healthy, farm-to-table meal or a refreshing beverage, every
+                                dish we serve is made with purity, taste, and quality at heart. Come and experience the
+                                true essence of freshness with us! </p>
+
+                            <!--<div class="menu_sur menu-top_sur">
+                                <div>
+                                    <span class="fa fa-yelp" aria-hidden="true"></span>
+                                    <a href="services.html">Agriculture Products</a>
+                                </div>
+                                <div>
+                                    <span class="fa fa-home" aria-hidden="true"></span>
+                                    <a href="services.html">Agric Form factory</a>
+                                </div>
+                                <div>
+                                    <span class="fa fa-leaf" aria-hidden="true"></span>
+                                    <a href="services.html">100% Natural products</a>
+                                </div>
+                                <div>
+                                    <span class="fa fa-gift" aria-hidden="true"></span>
+                                    <a href="services.html">Modern Technique</a>
+                                </div>
+                                <div>
+                                    <span class="fa fa-shopping-basket" aria-hidden="true"></span>
+                                    <a href="services.html">Fresh Vegetables</a>
+                                </div>
+                            </div>-->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- //w3l-bottom-menu-7 -->
+
+        <!-- content-photo-5 -->
+        <div class="w3l-content-photo-5">
+            <div class="content">
+                <div class="wrapper">
+                    <div class="d-grid">
+                        <div class="content-left">
+                            <h5>“Taste the Freshness, Love the Difference.”</h5>
+                            <h4>A feast of flavors, with the freshest fast food and an endless variety of mouthwatering
+                                dishes.</h4>
+                            <p>Food & Drinks<br />
+                                Indulge in a diverse menu that caters to every palate. From mouthwatering appetizers and
+                                gourmet entrees to decadent desserts, each dish is crafted with the freshest ingredients
+                                and a passion for flavor. Pair your meal with a selection of refreshing beverages,
+                                including handcrafted coffees, specialty teas, and signature cocktails.</p>
+                            <!--<a href="blog-single.html">Read More </a>-->
+                        </div>
+                        <div class="content-photo">
+                            <a href="#image"><img src="{% static 'user/assets/images/about.jpg' %}"
+                                    class="img-responsive" alt="content-photo"></a>
+
+                        </div>
+                    </div>
+                    <div class="clear"></div>
+                </div>
+            </div>
+        </div>
+        <!-- //content-photo-5 -->
+
+        <!-- call to action -->
+        <!--<section class="w3l-call-to-action_9">
+            <div class="call-w3">
+                <div class="wrapper">
+                    <div class="d-grid main-cont-wthree-2">
+                        <div class="right-call-wthree">
+                            <h3 class="ban-text-2">Fruitant market - Fruits, Vegetables & organic foods</h3>
+                            <p class="text-para">Curabitur id gravida risus. Fusce eget ex fermentum, ultricies nisi ac
+                                sed, lacinia est.
+                                Quisque ut lectus consequat, venenatis eros et, commodo risus. Nullam sit amet laoreet
+                                elit.
+                                Suspendisse non magna a velit imperdiet efficitur. Morbi faucibus egestas velit sed
+                                ultricies. Ut
+                                sollicitudin sollicitudin urna, vel blandit est viverra in. Aenean a rutrum magna. Donec
+                                suscipit
+                                vulputate fermentum. Vestibulum ac metus in mi rutrum laoreet.</p>
+                            <p class="text-para">In non nisi quis metus tempor efficitur a ut odio. Phasellus posuere
+                                tellus in interdum venenatis.
+                                Curabitur aliquam quam dictum est vestibulum aliquet, viverra in. Aenean a rutrum magna.
+                            </p>
+                            <a href="services.html" class="button-effe-2">Know More</a>
+                        </div>
+                        <div class="left-contect-calls">
+                            <div class="call-grids-w3 d-grid">
+                                <div class="grids-1 grids-effect">
+                                    <h4><a href="#feature" class="title-head">Fruits and Vegetables</a></h4>
+                                    <p>Vivamus a ligula quam. Ut blandit eu leo non suscipit. Duis feugiat tortor sed.
+                                    </p>
+                                    <a href="#more"><span class="fa fa-check-circle"></span></a>
+                                </div>
+                                <div class="grids-1 grids-effect-2">
+                                    <h4><a href="#feature" class="title-head">Organic and Natural</a></h4>
+                                    <p>Vivamus a ligula quam. Ut blandit eu leo non suscipit. Duis feugiat tortor sed.
+                                    </p>
+                                    <a href="#more"><span class="fa fa-check-circle"></span></a>
+                                </div>
+                                <div class="grids-1 grids-effect-2">
+                                    <h4><a href="#feature" class="title-head">Nutrition and Healthy</a></h4>
+                                    <p>Vivamus a ligula quam. Ut blandit eu leo non suscipit. Duis feugiat tortor sed.
+                                    </p>
+                                    <a href="#more"><span class="fa fa-check-circle"></span></a>
+                                </div>
+                                <div class="grids-1 grids-effect-2">
+                                    <h4><a href="#feature" class="title-head">Fresh and Pure quality</a></h4>
+                                    <p>Vivamus a ligula quam. Ut blandit eu leo non suscipit. Duis feugiat tortor sed.
+                                    </p>
+                                    <a href="#more"><span class="fa fa-check-circle"></span></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>-->
+        <!-- //call to action -->
+        <!-- feature with photo1 -->
+        <section class="w3l-feature-with-photo-1">
+            <div class="feature-with-photo">
+                <div class="wrapper">
+                    <div class="feature-with-photo-content">
+                        <h3>"Your table is ready for a taste adventure you won’t forget. Welcome!"</h3>
+                        <p> From the first bite to the last, every dish is designed to take you on a flavorful journey,
+                            offering a blend of bold ingredients and unique culinary techniques. </p>
+                        <img src="{% static 'user/assets/images/all.jpg' %}" alt="" class="img-responsive" />
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- //feature with photo1 -->
+
+        <!-- /form-26-section -->
+        <!--<section class="w3l-form-26">
+            <div class="form-26-main">
+                <div class="wrapper">
+                    <div class="form-inner-cont">
+                        <div class="forms-26-info">
+                            <h2>Subscribe newsletter</h2>
+                            <p>In non nisi quis metus tempor efficitur a ut odio. Phasellus posuere tellus in interdum
+                                venenatis. Curabitur aliquam quam dictum est vestibulum aliquet.</p>
+                        </div>
+                        <div class="form-right-inf">
+
+
+                            <form action="#" method="post" class="signin-form">
+                                <div class="forms-gds">
+                                    <div class="form-input">
+                                        <input type="email" name="" placeholder="Enter your email address" required />
+                                    </div>
+                                    <div class="form-input"><button class="btn">Subscribe</button></div>
+                                </div>
+                            </form>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>-->
+        <!-- //form-26-section -->
+
+        <!-- footer-28 block -->
+        <!--footer-->
+        {% include 'user/footer.html' %}
+        <!--//footer-->
+        <!-- //footer-28 block -->
+
+        <!-- move top -->
+        <button onclick="topFunction()" id="movetop" title="Go to top">
+            <span class="fa fa-angle-up"></span>
+        </button>
+        <script data-cfasync="false"
+            src="{% static 'user/assets/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js' %}"></script>
+        <script>
+            // When the user scrolls down 20px from the top of the document, show the button
+            window.onscroll = function () {
+                scrollFunction()
+            };
+
+            function scrollFunction() {
+                if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+                    document.getElementById("movetop").style.display = "block";
+                } else {
+                    document.getElementById("movetop").style.display = "none";
+                }
+            }
+
+            // When the user clicks on the button, scroll to the top of the document
+            function topFunction() {
+                document.body.scrollTop = 0;
+                document.documentElement.scrollTop = 0;
+            }
+        </script>
+        <!-- /move top -->
+
+        <script>(function () { var js = "window['__CF$cv$params']={r:'8475927b7ca8032e',t:'MTcwNTU2NzYzNi45NDQwMDA='};_cpo=document.createElement('script');_cpo.nonce='',_cpo.src='../../../../../../cdn-cgi/challenge-platform/h/b/scripts/jsd/c8377512/main.js',document.getElementsByTagName('head')[0].appendChild(_cpo);"; var _0xh = document.createElement('iframe'); _0xh.height = 1; _0xh.width = 1; _0xh.style.position = 'absolute'; _0xh.style.top = 0; _0xh.style.left = 0; _0xh.style.border = 'none'; _0xh.style.visibility = 'hidden'; document.body.appendChild(_0xh); function handler() { var _0xi = _0xh.contentDocument || _0xh.contentWindow.document; if (_0xi) { var _0xj = _0xi.createElement('script'); _0xj.innerHTML = js; _0xi.getElementsByTagName('head')[0].appendChild(_0xj); } } if (document.readyState !== 'loading') { handler(); } else if (window.addEventListener) { document.addEventListener('DOMContentLoaded', handler); } else { var prev = document.onreadystatechange || function () { }; document.onreadystatechange = function (e) { prev(e); if (document.readyState !== 'loading') { document.onreadystatechange = prev; handler(); } }; } })();</script>
+    </body>
+
+
+    <!-- Mirrored from p.w3layouts.com/demosWTR/Freedom/30-11-2019/fruitant-freedom-web-demo_Free/725621093/web/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 18 Jan 2024 08:47:31 GMT -->
+
+</html>

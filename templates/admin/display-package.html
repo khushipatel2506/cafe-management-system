@@ -1,0 +1,128 @@
+{% load static %}
+
+<!DOCTYPE HTML>
+<html>
+
+<head>
+	<title>The Garden cafe & Restro Admin pannel</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<meta name="keywords" content="Novus Admin Panel Responsive web template, Bootstrap Web Templates, Flat Web Templates, Android Compatible web template, 
+SmartPhone Compatible web template, free WebDesigns for Nokia, Samsung, LG, SonyEricsson, Motorola web design" />
+	<script
+		type="application/x-javascript"> addEventListener("load", function() { setTimeout(hideURLbar, 0); }, false); function hideURLbar(){ window.scrollTo(0,1); } </script>
+	<!-- Bootstrap Core CSS -->
+	<link href="{% static 'admin/css/bootstrap.css' %}" rel='stylesheet' type='text/css' />
+	<!-- Custom CSS -->
+	<link href="{% static 'admin/css/style.css' %}" rel='stylesheet' type='text/css' />
+	<!-- font CSS -->
+	<!-- font-awesome icons -->
+	<link href="{% static 'admin/css/font-awesome.css' %}" rel="stylesheet">
+	<!-- //font-awesome icons -->
+	<!-- js-->
+	<script src="{% static 'admin/js/jquery-1.11.1.min.js' %}"></script>
+	<script src="{% static 'admin/js/modernizr.custom.js' %}"></script>
+	<!--webfonts-->
+	<link href='//fonts.googleapis.com/css?family=Roboto+Condensed:400,300,300italic,400italic,700,700italic'
+		rel='stylesheet' type='text/css'>
+	<!--//webfonts-->
+	<!--animate-->
+	<link href="{% static 'admin/css/animate.css' %}" rel="stylesheet" type="text/css" media="all">
+	<script src="{% static 'admin/js/wow.min.js' %}"></script>
+	<script>
+		new WOW().init();
+	</script>
+	<!--//end-animate-->
+	<!-- Metis Menu -->
+	<script src="{% static 'admin/js/metisMenu.min.js' %}"></script>
+	<script src="{% static 'admin/js/custom.js' %}"></script>
+	<link href="{% static 'admin/css/custom.css' %}" rel="stylesheet">
+	<!--//Metis Menu -->
+</head>
+
+<body class="cbp-spmenu-push">
+	<div class="main-content">
+		<!--sidebar-->
+		{% include 'admin/sidebar.html' %}
+		<!--header-->
+		{% include 'admin/header.html' %}
+		<!-- main content start-->
+		<div id="page-wrapper">
+			<div class="main-page">
+				<div class="tables">
+					<h3 class="title1">Tables</h3>
+					<div class="bs-example widget-shadow" data-example-id="bordered-table">
+						{% if messages %}
+						{% for msg in messages %}
+						<div class="alert alert-{{msg.level_tag}}" role="alert">
+							{{msg.message}}
+						</div>
+						{% endfor %}
+						{% endif %}
+						<h4>Package :</h4>
+						<form method="post">
+							{% csrf_token %}
+							<table class="table table-bordered">
+								<thead>
+									<tr>
+
+										<th>package_id</th>
+										<th>packge_name</th>
+										<th>discription</th>
+										<th>packge_price</th>
+										<th>Action</th>
+									</tr>
+								</thead>
+								<tbody>
+									{% for i in mydata %}
+									<tr>
+										<td>{{i.0}}</td>
+										<td>{{i.1}}</td>
+										<td>{{i.2}}</td>
+										<td>{{i.3}}</td>
+										<td><a href="packageedit/{{i.0}}">Edit</a> |
+											<a href="packagedelete/{{i.0}}">Delete</a>
+
+										</td>
+									</tr>
+									{% endfor %}
+								</tbody>
+							</table>
+						</form>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!--footer-->
+	{% include 'admin/footer.html' %}
+	<!--//footer-->
+	<!-- Classie -->
+	<script src="{% static 'admin/js/classie.js' %}"></script>
+	<script>
+		var menuLeft = document.getElementById('cbp-spmenu-s1'),
+			showLeftPush = document.getElementById('showLeftPush'),
+			body = document.body;
+
+		showLeftPush.onclick = function () {
+			classie.toggle(this, 'active');
+			classie.toggle(body, 'cbp-spmenu-push-toright');
+			classie.toggle(menuLeft, 'cbp-spmenu-open');
+			disableOther('showLeftPush');
+		};
+
+		function disableOther(button) {
+			if (button !== 'showLeftPush') {
+				classie.toggle(showLeftPush, 'disabled');
+			}
+		}
+	</script>
+	<!--scrolling js-->
+	<script src="{% static 'admin/js/jquery.nicescroll.js' %}"></script>
+	<script src="{% static 'admin/js/scripts.js' %}"></script>
+	<!--//scrolling js-->
+	<!-- Bootstrap Core JavaScript -->
+	<script src="{% static 'admin/js/bootstrap.js' %}"> </script>
+</body>
+
+</html>

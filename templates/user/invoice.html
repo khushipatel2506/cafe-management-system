@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice - Garden Cafe & Restro</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .invoice {
+            margin-top: 50px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .invoice-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .invoice-header h1 {
+            color: #2ecc71;
+        }
+
+        .invoice-header p {
+            font-size: 18px;
+            color: #7f8c8d;
+        }
+
+        .invoice-table td,
+        .invoice-table th {
+            padding: 12px;
+            text-align: center;
+        }
+
+        .invoice-table th {
+            background-color: #f8f9fa;
+        }
+
+        .total {
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .total-amount {
+            font-size: 24px;
+            color: #27ae60;
+        }
+
+        .btn-print {
+            margin-top: 20px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #7f8c8d;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="invoice">
+            <div class="invoice-header">
+                <h1>The Garden Cafe & Restro</h1>
+                <p>Address: 4th floor , 401, giriraj anclave ,
+                    Nr .kp . residency , Nikol,
+                    Ahmedabad-382350 | Phone: 7415571557
+                </p>
+                <p>Email: gardencafeandrestro25@gmail.com
+                </p>
+            </div>
+           
+            <div class="row">
+                <div class="col-md-6">
+                    <p><strong>Bill To:</strong></p>
+                    <p>{{data.6}}</p>
+                    <p>{{data.7}}</p>
+                    <p>{{data.8}}</p>
+                </div>
+
+                <div class="col-md-6 text-md-end">
+                    <p><strong>Invoice Id:</strong>{{data.0}}</p>
+                    <p><strong>Date:</strong>{{data.1}}</p>
+                </div>
+            </div>
+
+            <table class="table table-bordered invoice-table">
+                <thead>
+                    <tr>
+                        <th>Item</th>
+                        
+                        <th>Quantity</th>
+                        <th>Unit Price</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for i in data1%}
+                        <tr>
+                            
+                            <td>{{i.1}}</td>
+                            <td>{{i.2}}</td>
+                            <td>{{i.3}}</td>
+                            <td>{{i.4}}</td>
+                        </tr>
+                        {% endfor %}
+                   
+                    
+                    
+                    <tr class="total">
+                        <td colspan="3" class="text-end">Total</td>
+                        <td> {{total}}</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="footer">
+                <p>Thank you for dining with us! We hope to see you again soon at The Garden Cafe & Restro.</p>
+            </div>
+
+            <!-- Print Button -->
+            <button class="btn btn-success btn-print" onclick="window.print()">Print Invoice</button>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

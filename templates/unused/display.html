@@ -1,0 +1,24 @@
+<html>
+    <body>
+        <table border='1'>
+            <thead class="thead">
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Gender</th>
+                </tr>
+            </thead>
+            {% for i in mydata %}
+            <tr>
+                <td>{{i.0}}</td>
+                <td>{{i.1}}</td>
+                <td>{{i.2}}</td>
+                <td><a href="edit/{{i.0}}">Edit</a>
+                    <a href="delete/{{i.0}}">Delete</a>
+                    
+                </td>
+            </tr>
+            {% endfor %}
+        </table>
+    </body>
+</html>

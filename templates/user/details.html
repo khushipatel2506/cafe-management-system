@@ -1,0 +1,559 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from p.w3layouts.com/demosWTR/Freedom/30-11-2019/fruitant-freedom-web-demo_Free/725621093/web/ecommerce-single.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 18 Jan 2024 08:48:13 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>The Garden Cafe & Restro</title>
+  <link rel="stylesheet" href="{% static 'user/assets/css/style-freedom.css' %}">
+</head>
+<body>
+<script src="{% static 'user/assets/ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js' %}"></script><script src="{% static 'user/assets/m.servedby-buysellads.com/monetization.js' %}" type="text/javascript"></script>
+<script>
+(function(){
+	if(typeof _bsa !== 'undefined' && _bsa) {
+  		// format, zoneKey, segment:value, options
+  		_bsa.init('flexbar', 'CKYI627U', 'placement:w3layoutscom');
+  	}
+})();
+</script>
+<script>
+(function(){
+if(typeof _bsa !== 'undefined' && _bsa) {
+	// format, zoneKey, segment:value, options
+	_bsa.init('fancybar', 'CKYDL2JN', 'placement:demo');
+}
+})();
+</script>
+<script>
+(function(){
+	if(typeof _bsa !== 'undefined' && _bsa) {
+  		// format, zoneKey, segment:value, options
+  		_bsa.init('stickybox', 'CKYI653J', 'placement:w3layoutscom');
+  	}
+})();
+</script>
+<!--<script>(function(v,d,o,ai){ai=d.createElement("script");ai.defer=true;ai.async=true;ai.src=v.location.protocol+o;d.head.appendChild(ai);})(window, document, "//a.vdo.ai/core/w3layouts_V2/vdo.ai.js?vdo=34");</script>-->
+<div id="codefund"><!-- fallback content --></div>
+<script src="{% static 'user/assets/codefund.io/properties/441/funder.js' %}" async="async"></script>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src='https://www.googletagmanager.com/gtag/js?id=G-98H8KRKT85'></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-98H8KRKT85');
+</script>
+<meta name="robots" content="noindex">
+<body>
+	<!-- Demo bar start -->
+  <link rel="stylesheet" href="{% static 'user/assets/css/font-awesome.min.css' %}">
+<!-- New toolbar-->
+<style>
+* {
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+}
+
+
+#w3lDemoBar.w3l-demo-bar {
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9999;
+  padding: 40px 5px;
+  padding-top:70px;
+  margin-bottom: 70px;
+  background: #0D1326;
+  border-top-left-radius: 9px;
+  border-bottom-left-radius: 9px;
+}
+
+#w3lDemoBar.w3l-demo-bar a {
+  display: block;
+  color: #e6ebff;
+  text-decoration: none;
+  line-height: 24px;
+  opacity: .6;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+#w3lDemoBar.w3l-demo-bar span.w3l-icon {
+  display: block;
+}
+
+#w3lDemoBar.w3l-demo-bar a:hover {
+  opacity: 1;
+}
+
+#w3lDemoBar.w3l-demo-bar .w3l-icon svg {
+  color: #e6ebff;
+}
+#w3lDemoBar.w3l-demo-bar .responsive-icons {
+  margin-top: 30px;
+  border-top: 1px solid #41414d;
+  padding-top: 40px;
+}
+#w3lDemoBar.w3l-demo-bar .demo-btns {
+  border-top: 1px solid #41414d;
+  padding-top: 30px;
+}
+#w3lDemoBar.w3l-demo-bar .responsive-icons a span.fa {
+  font-size: 26px;
+}
+#w3lDemoBar.w3l-demo-bar .no-margin-bottom{
+  margin-bottom:0;
+}
+.toggle-right-sidebar span {
+  background: #0D1326;
+  width: 50px;
+  height: 50px;
+  line-height: 50px;
+  text-align: center;
+  color: #e6ebff;
+  border-radius: 50px;
+  font-size: 26px;
+  cursor: pointer;
+  opacity: .5;
+}
+.pull-right {
+  float: right;
+  position: fixed;
+  right: 0px;
+  top: 70px;
+  width: 90px;
+  z-index: 99999;
+  text-align: center;
+}
+/* ============================================================
+RIGHT SIDEBAR SECTION
+============================================================ */
+
+#right-sidebar {
+  width: 90px;
+  position: fixed;
+  height: 100%;
+  z-index: 1000;
+  right: 0px;
+  top: 0;
+  margin-top: 60px;
+  -webkit-transition: all .5s ease-in-out;
+  -moz-transition: all .5s ease-in-out;
+  -o-transition: all .5s ease-in-out;
+  transition: all .5s ease-in-out;
+  overflow-y: auto;
+}
+
+/* ============================================================
+RIGHT SIDEBAR TOGGLE SECTION
+============================================================ */
+
+.hide-right-bar-notifications {
+  margin-right: -300px !important;
+  -webkit-transition: all .3s ease-in-out;
+  -moz-transition: all .3s ease-in-out;
+  -o-transition: all .3s ease-in-out;
+  transition: all .3s ease-in-out;
+}
+
+
+
+@media (max-width: 992px) {
+  #w3lDemoBar.w3l-demo-bar a.desktop-mode{
+      display: none;
+
+  }
+}
+@media (max-width: 767px) {
+  #w3lDemoBar.w3l-demo-bar a.tablet-mode{
+      display: none;
+
+  }
+}
+@media (max-width: 568px) {
+  #w3lDemoBar.w3l-demo-bar a.mobile-mode{
+      display: none;
+  }
+  #w3lDemoBar.w3l-demo-bar .responsive-icons {
+      margin-top: 0px;
+      border-top: none;
+      padding-top: 0px;
+  }
+  #right-sidebar,.pull-right {
+      width: 90px;
+  }
+  #w3lDemoBar.w3l-demo-bar .no-margin-bottom-mobile{
+      margin-bottom: 0;
+  }
+}
+</style>
+<!--<div class="pull-right toggle-right-sidebar">
+<span class="fa title-open-right-sidebar tooltipstered fa-angle-double-right"></span>
+</div>-->
+
+<!--<div id="right-sidebar" class="right-sidebar-notifcations nav-collapse">
+<div class="bs-example bs-example-tabs right-sidebar-tab-notification" data-example-id="togglable-tabs">
+
+    <div id="w3lDemoBar" class="w3l-demo-bar">
+        <div class="demo-btns">
+        <a href="https://w3layouts.com/?p=">
+            <span class="w3l-icon -back">
+                <span class="fa fa-arrow-left"></span>
+            </span>
+            <span class="w3l-text">Back</span>
+        </a>
+        <a href="https://w3layouts.com/?p=">
+            <span class="w3l-icon -download">
+                <span class="fa fa-download"></span>
+            </span>
+            <span class="w3l-text">Download</span>
+        </a>
+        <a href="https://w3layouts.com/checkout/?add-to-cart=" class="no-margin-bottom-mobile">
+            <span class="w3l-icon -buy">
+                <span class="fa fa-shopping-cart"></span>
+            </span>
+            <span class="w3l-text">Buy</span>
+        </a>
+    </div>-->
+        <!---<div class="responsive-icons">
+            <a href="#url" class="desktop-mode">
+                <span class="w3l-icon -desktop">
+                    <span class="fa fa-desktop"></span>
+                </span>
+            </a>
+            <a href="#url" class="tablet-mode">
+                <span class="w3l-icon -tablet">
+                    <span class="fa fa-tablet"></span>
+                </span>
+            </a>
+            <a href="#url" class="mobile-mode no-margin-bottom">
+                <span class="w3l-icon -mobile">
+                    <span class="fa fa-mobile"></span>
+                </span>
+            </a>
+        </div>-->
+    </div>
+    <div class="right-sidebar-panel-content animated fadeInRight" tabindex="5003"
+        style="overflow: hidden; outline: none;">
+    </div>
+</div>
+</div>
+</div>
+
+
+<!-- Headers-4 block -->
+<!--header-->
+{% include 'user/header.html' %}
+<!-- Headers end-->
+<!-- Headers-4 block -->
+<script src="{% static 'user/assets/js/jquery-3.3.1.min.js' %}"></script>
+<script>
+    $('#drop').change(function () {
+        if ($('#drop').is(":checked")) {
+            $('body').css('overflow', 'hidden');
+        } else {
+            $('body').css('overflow', 'auto');
+        }
+    });
+</script>
+<section class="w3l-ecommerce-single">
+    <div class="ecommerce-page">
+        <div class="wrapper">
+            <div class="ecommerce-cart-two">
+                <div class="cart-image">
+                    <a href="ecommerce-single.html" class="column-img" id="zoomIn">
+                        <figure>
+                            <img src="/media/{{mydata.4}}" alt="product" class="img-responsive" />
+                        </figure>
+                    </a>
+
+                </div>
+        
+
+                <div class="cart-details">
+                    <h4>{{mydata.1}}</h4>
+                    <div class="ratings">
+                        <ul class="star">
+                            <li><a href="#star"><span class="fa fa-star" aria-hidden="true"></span></a>
+                            </li>
+                            <li><a href="#star"><span class="fa fa-star" aria-hidden="true"></span></a>
+                            </li>
+                            <li><a href="#star"><span class="fa fa-star-half-o" aria-hidden="true"></span></a>
+                            </li>
+                            <li><a href="#star"><span class="fa fa-star-o" aria-hidden="true"></span></a>
+                            </li>
+                            <li><a href="#star"><span class="fa fa-star-o" aria-hidden="true"></span></a>
+                            </li>
+                        </ul>
+                    </div>
+                    <ul>
+                        <li><h6>₹{{mydata.3}}</h6></li>
+
+                        <!--<li><del>$200.00</del></li>
+                        <li><p>Free delivery</p></li>-->
+                    </ul>
+                    <p class="single">{{mydata.2}}</p>
+                    <div class="sec-grid-1">
+                        <label>Quantity:</label>
+                        <div class="disply-cont">
+                            <input type="number" value="1" min="1">
+                        </div>
+                    </div>
+                    <div class="occasion-cart">
+                        <a href="/user/addtocart/{{mydata.0}}" class="add-cart"><span class="fa fa-shopping-basket">Add to cart</span></a>
+                        <!--<a href="/user/addtocart/{{i.0}}" class="add-cart">Add to cart</a>-->
+                    </div>
+                </div>             
+            </div>
+        </div>
+    </div>
+</section>
+<div class="w3l-contect-12">
+    <div class="main-top">
+        <div class="wrapper padding-bord">
+            <input id="tab1" type="radio" name="tabs" checked>
+            <input id="tab2" type="radio" name="tabs">
+            <label class="tabtle" for="tab2">Reviews    </label>
+            <input id="tab3" type="radio" name="tabs">
+            
+            <section id="content2" class="tab-content">
+                <div class="comment-top">
+                    <div class="media">
+                        <img src="assets/images/c1.jpg" alt="" class="img-responsive">
+                        <div class="media-body ml-3">
+                            <h6 class="content-heading">Joseph Goh</h6>
+                            <p>Lorem Ipsum convallis diam consequat magna vulputate malesuada, labore aute irudre dolor id dignissim sapien apien aute 
+                                irudre dolor in elit sed uta labore aute irudre dolor in elit sed uta labore labore aute irudre dolor.
+                            </p>
+                            <a href="#follow" class="btn button mt-3">Follow</a>
+                        </div>
+                    </div>
+                    <div class="media mt-5">
+                        <img src="assets/images/c2.jpg" alt="" class="img-responsive">
+                        <div class="media-body ml-3">
+                            <h6 class="content-heading">Goh James</h6>
+                            <p>Cursus eros a ornare elit. labore aute irudre dolor Duis aute irudre dolor in elit sed uta labore dolore
+                                reprehender labore aute irudre dolor in elit sed uta labore aute irudre.
+                            </p>
+                            <a href="#follow" class="btn button">Follow</a>
+                        </div>
+                    </div>
+                    <div class="add-review content12-1">
+                        <h6 class="content-heading">Add a Review</h6>
+                        <form action="#" method="post">
+                            <div class="media">
+                                <input type="text" name="Name" required="Name" placeholder="Your Name">
+                                <input type="email" name="Email" required="Email" placeholder="Your Email">
+                            </div>
+                            <textarea name="Message" required="" placeholder="Write your comments here"></textarea>
+                            <button class="buttonbg" type="submit">Send Review</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        
+        </div>
+    </div>
+</div>
+<!--<div class="w3l-contect-12">
+		<div class="main-top">
+			<div class="wrapper padding-bord">
+				<input id="tab1" type="radio" name="tabs" checked>
+				<label class="tabtle" for="tab1">Product description</label>
+				<input id="tab2" type="radio" name="tabs">
+				<label class="tabtle" for="tab2">Reviews(02)</label>
+				<input id="tab3" type="radio" name="tabs">
+				<label class="tabtle" for="tab3">Additional Information</label>
+				<section id="content1" class="tab-content">
+					<div class="content12-1">
+						<p class="content-para">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+							tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+							exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+						<p class="content-para">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
+							dolore
+							eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
+							officia deserunt mollit anim id est laborum."</p>
+						<p class="content-para">Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+							accusantium
+							doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et
+							quasi
+							architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit
+							aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione
+							voluptatem
+							sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet,
+							consectetur,
+							adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam
+							aliquam quaerat voluptatem.</p>
+					</div>
+				</section>
+				<section id="content2" class="tab-content">
+					<div class="comment-top">
+						<div class="media">
+							<img src="{% static 'user/assets/images/c1.jpg' %}" alt="" class="img-responsive">
+							<div class="media-body ml-3">
+								<h6 class="content-heading">Joseph Goh</h6>
+								<p>Lorem Ipsum convallis diam consequat magna vulputate malesuada, labore aute irudre dolor id dignissim sapien apien aute 
+                                    irudre dolor in elit sed uta labore aute irudre dolor in elit sed uta labore labore aute irudre dolor.
+								</p>
+								<a href="#follow" class="btn button mt-3">Follow</a>
+							</div>
+						</div>
+						<div class="media mt-5">
+							<img src="{% static 'user/assets/images/c2.jpg' %}" alt="" class="img-responsive">
+							<div class="media-body ml-3">
+								<h6 class="content-heading">Goh James</h6>
+								<p>Cursus eros a ornare elit. labore aute irudre dolor Duis aute irudre dolor in elit sed uta labore dolore
+									reprehender labore aute irudre dolor in elit sed uta labore aute irudre.
+								</p>
+								<a href="#follow" class="btn button">Follow</a>
+							</div>
+						</div>
+						<div class="add-review content12-1">
+							<h6 class="content-heading">Add a Review</h6>
+							<form action="#" method="post">
+								<div class="media">
+									<input type="text" name="Name" required="Name" placeholder="Your Name">
+									<input type="email" name="Email" required="Email" placeholder="Your Email">
+								</div>
+								<textarea name="Message" required="" placeholder="Write your comments here"></textarea>
+								<button class="buttonbg" type="submit">Send Review</button>
+							</form>
+						</div>
+					</div>
+				</section>
+				<section id="content3" class="tab-content">
+					<div class="content12-1">
+						<h6 class="content-heading">Additional information of the product</h6>
+						<p class="content-para">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
+							dolore
+							eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
+							officia deserunt mollit anim id est laborum."</p>
+						<p class="content-para">Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+							accusantium
+							doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et
+							quasi
+							architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit
+							aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione
+							voluptatem
+							sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet,
+							consectetur,
+							adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam
+							aliquam quaerat voluptatem.</p>
+					</div>
+				</section>
+			</div>
+		</div>
+	</div>
+<section class="w3l-products-2">
+    <h3 class="heading">Related Products</h3>
+	<div class="wrapper">
+		<div class="product">
+			<div class="main">
+				<div class="grid grid-column-2">
+					<div class="column1">
+						<a href="ecommerce-single.html"><img src="{% static 'user/assets/images/e1.png' %}" class="img-responsive" /></a>
+						<a href="#para1">
+							<p class="product-para">$20.00 </p>
+						</a>
+						<a href="#price1">
+							<p class="price">$34.00</p>
+						</a>
+						<a href="ecommerce-single.html">
+							<p class="heading">Pure & Fresh brinjals from the Farm</p>
+						</a>
+						<a href="ecommerce-cart.html" class="add-cart"><span class="fa fa-shopping-basket"></span></a>
+						<a href="ecommerce-single.html" class="buy">Buy Now</a>
+					</div>
+					<div class="column2">
+						<a href="ecommerce-single.html"><img src="{% static 'user/assets/images/e2.png' %}" class="img-responsive" /></a>
+						<a href="#para2">
+							<p class="product-para">$990</p>
+						</a>
+						<a href="#price2">
+							<p class="price">$1,299</p>
+						</a>
+						<a href="ecommerce-single.html">
+							<p class="heading">Fresh and Natural Green Capsicums</p>
+						</a>
+						<a href="ecommerce-cart.html" class="add-cart"><span class="fa fa-shopping-basket"></span></a>
+						<a href="ecommerce-single.html" class="buy">Buy Now</a>
+					</div>
+					<div class="column3">
+						<a href="ecommerce-single.html"><img src="{% static 'user/assets/images/e3.png' %}" class="img-responsive" /></a>
+						<a href="#para3">
+							<p class="product-para">$2,100</p>
+						</a>
+						<a href="#price3">
+							<p class="price">$2,299</p>
+						</a>
+						<a href="ecommerce-single.html">
+							<p class="heading">Pure & Fresh brinjals from the Farm</p>
+						</a>
+						<a href="ecommerce-cart.html" class="add-cart"><span class="fa fa-shopping-basket"></span></a>
+						<a href="ecommerce-single.html" class="buy">Buy Now</a>
+					</div>
+					<div class="column4">
+						<a href="ecommerce-single.html"><img src="{% static 'user/assets/images/e4.png' %}" class="img-responsive" /></a>
+						<a href="#para4">
+							<p class="product-para">$99</p>
+						</a>
+						<a href="#price4">
+							<p class="price">$300</p>
+						</a>
+						<a href="ecommerce-single.html">
+							<p class="heading">Fresh and Natural Green Capsicums</p>
+						</a>
+						<a href="ecommerce-cart.html" class="add-cart"><span class="fa fa-shopping-basket"></span></a>
+						<a href="ecommerce-single.html" class="buy">Buy Now</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	</div>
+</section>-->
+
+<!-- footer-28 block -->
+<!--footer-->
+{% include 'user/footer.html' %}
+<!--//footer-->
+<!-- //footer-28 block -->
+
+<!-- move top -->
+<button onclick="topFunction()" id="movetop" title="Go to top">
+    <span class="fa fa-angle-up"></span>
+</button>
+<script data-cfasync="false" src="{% static 'user/assets/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js' %}"></script><script>
+    // When the user scrolls down 20px from the top of the document, show the button
+    window.onscroll = function () {
+        scrollFunction()
+    };
+
+    function scrollFunction() {
+        if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+            document.getElementById("movetop").style.display = "block";
+        } else {
+            document.getElementById("movetop").style.display = "none";
+        }
+    }
+
+    // When the user clicks on the button, scroll to the top of the document
+    function topFunction() {
+        document.body.scrollTop = 0;
+        document.documentElement.scrollTop = 0;
+    }
+</script>
+<!-- /move top -->
+
+<script>(function(){var js = "window['__CF$cv$params']={r:'847592cf7a82032e',t:'MTcwNTU2NzY0OS41MTAwMDA='};_cpo=document.createElement('script');_cpo.nonce='',_cpo.src='../../../../../../cdn-cgi/challenge-platform/h/b/scripts/jsd/c8377512/main.js',document.getElementsByTagName('head')[0].appendChild(_cpo);";var _0xh = document.createElement('iframe');_0xh.height = 1;_0xh.width = 1;_0xh.style.position = 'absolute';_0xh.style.top = 0;_0xh.style.left = 0;_0xh.style.border = 'none';_0xh.style.visibility = 'hidden';document.body.appendChild(_0xh);function handler() {var _0xi = _0xh.contentDocument || _0xh.contentWindow.document;if (_0xi) {var _0xj = _0xi.createElement('script');_0xj.innerHTML = js;_0xi.getElementsByTagName('head')[0].appendChild(_0xj);}}if (document.readyState !== 'loading') {handler();} else if (window.addEventListener) {document.addEventListener('DOMContentLoaded', handler);} else {var prev = document.onreadystatechange || function () {};document.onreadystatechange = function (e) {prev(e);if (document.readyState !== 'loading') {document.onreadystatechange = prev;handler();}};}})();</script></body>
+
+
+<!-- Mirrored from p.w3layouts.com/demosWTR/Freedom/30-11-2019/fruitant-freedom-web-demo_Free/725621093/web/ecommerce-single.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 18 Jan 2024 08:48:13 GMT -->
+</html>
